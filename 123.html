@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Formulario de Inscripción</title>
+    <link rel="stylesheet" type="text/css" href="estilos.css">
+    <link rel="icon" href="favicon.ico">
+</head>
+<body>
+    <header>
+        <h1>Formulario de Inscripción</h1>
+        <nav>
+            <ul>
+                <li><a href="index.html">Inicio</a></li>
+                <!-- Agrega más enlaces aquí si tienes más páginas -->
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section class="form-section">
+            <form action="mailto:navarropedrodaniel@gmail.com" method="post" enctype="text/plain">
+                <fieldset>
+                    <legend>Datos del Estudiante</legend>
+                    <label>Nombre: <input type="text" name="nombre_estudiante" required></label>
+                    <label>Género:
+                        <select name="genero_estudiante">
+                            <option value="masculino">Masculino</option>
+                            <option value="femenino">Femenino</option>
+                            <option value="otro">Otro</option>
+                        </select>
+                    </label>
+                    <label>DPI (si tuviese): <input type="text" name="dpi_estudiante"></label>
+                    <label>Subir fotografía: <input type="file" name="foto_estudiante"></label>
+                    <label class="checkbox-label">
+                        <input type="checkbox" name="aceptar_condiciones" required> Acepto las condiciones del contrato
+                    </label>
+                </fieldset>
+
+                <fieldset>
+                    <legend>Datos del Padre o Encargado</legend>
+                    <label>Fecha de Nacimiento: <input type="date" name="fecha_nacimiento_encargado"></label>
+                    <label>Edad: <input type="number" name="edad_encargado"></label>
+                    <label>Dirección: <input type="text" name="direccion_encargado"></label>
+                    <label>Teléfonos: <input type="tel" name="telefonos_encargado"></label>
+                    <label>Parentesco del estudiante:
+                        <select name="parentesco">
+                            <option value="padre">Padre</option>
+                            <option value="madre">Madre</option>
+                            <option value="encargado">Encargado</option>
+                        </select>
+                    </label>
+                    <label>Sugerencias al establecimiento:
+                        <textarea name="sugerencias" rows="4" cols="50"></textarea>
+                    </label>
+                </fieldset>
+                <div class="form-buttons">
+                    <input type="submit" value="Enviar las preguntas">
+                    <input type="reset" value="Restablecer Formulario">
+                </div>
+            </form>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2025 Formulario de Inscripción. Todos los derechos reservados.</p>
+    </footer>
+</body>
+</html>
